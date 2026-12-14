@@ -1,0 +1,10 @@
+<Window x:Class="PixelApp.UsersWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Пользователи" Height="500" Width="800" WindowStartupLocation="CenterOwner" Background="#F2F7FA">
+ <Grid Margin="20">
+  <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+  <TextBlock Text="Пользователи системы" FontSize="24" FontWeight="Bold" Foreground="#245C78" Margin="0,0,0,15"/>
+  <DataGrid x:Name="UsersGrid" Grid.Row="1" IsReadOnly="True" AutoGenerateColumns="True"/>
+ </Grid>
+</Window>

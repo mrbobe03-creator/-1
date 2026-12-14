@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PixelApp", "PixelApp\PixelApp.csproj", "{5D1C0066-F33E-4B3C-B10C-7F512018F806}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5D1C0066-F33E-4B3C-B10C-7F512018F806}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D1C0066-F33E-4B3C-B10C-7F512018F806}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D1C0066-F33E-4B3C-B10C-7F512018F806}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D1C0066-F33E-4B3C-B10C-7F512018F806}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0E88CDC8-78C2-4075-8019-6529B659603C}
+	EndGlobalSection
+EndGlobal

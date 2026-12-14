@@ -1,0 +1,45 @@
+<Window x:Class="PixelApp.MainWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Пиксель — каталог товаров" Height="700" Width="1120"
+ WindowStartupLocation="CenterScreen" Background="#F2F7FA">
+ <DockPanel Margin="20">
+  <StackPanel DockPanel.Dock="Top">
+   <Grid Margin="0,0,0,15">
+    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+    <StackPanel>
+     <TextBlock Text="ПИКСЕЛЬ" FontSize="30" FontWeight="Bold" Foreground="#245C78"/>
+     <TextBlock x:Name="UserText" FontSize="14"/>
+    </StackPanel>
+    <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+     <Button x:Name="AddButton" Content="Добавить товар" Padding="14,8" Margin="4" Click="Add_Click"/>
+     <Button x:Name="EditButton" Content="Изменить" Padding="14,8" Margin="4" Click="Edit_Click"/>
+     <Button x:Name="DeleteButton" Content="Удалить" Padding="14,8" Margin="4" Click="Delete_Click"/>
+     <Button x:Name="UsersButton" Content="Пользователи" Padding="14,8" Margin="4" Click="Users_Click"/>
+     <Button Content="Выйти" Padding="14,8" Margin="4" Click="Logout_Click"/>
+    </StackPanel>
+   </Grid>
+   <DockPanel Margin="0,0,0,12">
+    <TextBox x:Name="SearchBox" Width="300" Height="34" Padding="8" FontSize="14" VerticalContentAlignment="Center"
+             ToolTip="Введите название или артикул"/>
+    <Button Content="Поиск" Width="90" Margin="8,0" Click="Search_Click"/>
+    <Button Content="Сбросить" Width="90" Click="Reset_Click"/>
+    <TextBlock x:Name="CountText" VerticalAlignment="Center" Margin="18,0"/>
+   </DockPanel>
+  </StackPanel>
+  <DataGrid x:Name="ProductsGrid" AutoGenerateColumns="False" IsReadOnly="True"
+            CanUserAddRows="False" SelectionMode="Single" FontSize="13"
+            Background="White" RowHeight="42" HeadersVisibility="Column">
+   <DataGrid.Columns>
+    <DataGridTextColumn Header="Артикул" Binding="{Binding Article}" Width="95"/>
+    <DataGridTextColumn Header="Наименование" Binding="{Binding ProductName}" Width="2*"/>
+    <DataGridTextColumn Header="Категория" Binding="{Binding CategoryName}" Width="130"/>
+    <DataGridTextColumn Header="Производитель" Binding="{Binding ManufacturerName}" Width="130"/>
+    <DataGridTextColumn Header="Цена, руб." Binding="{Binding FinalPrice, StringFormat=N2}" Width="105"/>
+    <DataGridTextColumn Header="Скидка, %" Binding="{Binding DiscountPercent}" Width="85"/>
+    <DataGridTextColumn Header="Остаток" Binding="{Binding StockQuantity}" Width="80"/>
+    <DataGridTextColumn Header="Фото" Binding="{Binding PhotoPath}" Width="100"/>
+   </DataGrid.Columns>
+  </DataGrid>
+ </DockPanel>
+</Window>
